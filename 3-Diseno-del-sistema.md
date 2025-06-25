@@ -6,3 +6,9 @@ Por último, el Arduino recibe la palabra y la cantidad de veces que se repite y
 A continuación se muestra el diagrama de funcionamiento: 
 
 ![Diagrama de funcionamiento del sistema.](https://github.com/AlpizarGregory/RoboticTEC/blob/main/images/diagrama.jpg)
+
+EL siguiente esquema muestra cómo las diferentes capas del sistema interactúan para lograr la comunicación y control de la mano robótica, desde la aplicación cliente hasta el hardware físico a través del driver y la biblioteca estática.
+
+![Diagrama de capas del proyecto RoboticTEC](images/capas.png)
+
+*El diagrama muestra la arquitectura en capas del proyecto RoboticTEC, desde la aplicación cliente que envía datos cifrados, pasando por el servidor distribuido que procesa la información, la biblioteca que controla el hardware, el driver del sistema operativo, hasta el brazo robótico físico que ejecuta los movimientos.*

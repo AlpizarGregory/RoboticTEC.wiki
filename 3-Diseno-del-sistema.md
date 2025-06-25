@@ -10,5 +10,3 @@ A continuación se muestra el diagrama de funcionamiento:
 EL siguiente esquema muestra cómo las diferentes capas del sistema interactúan para lograr la comunicación y control de la mano robótica, desde la aplicación cliente hasta el hardware físico a través del driver y la biblioteca estática.
 
 ![Diagrama de capas del proyecto RoboticTEC](https://github.com/AlpizarGregory/RoboticTEC/blob/main/images/Diagrama%20de%20capas.png)
-
-*El diagrama muestra la arquitectura en capas del proyecto RoboticTEC, desde la aplicación cliente que envía datos cifrados, pasando por el servidor distribuido que procesa la información, la biblioteca que controla el hardware, el driver del sistema operativo, hasta el brazo robótico físico que ejecuta los movimientos.*

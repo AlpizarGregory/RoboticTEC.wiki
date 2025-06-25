@@ -10,8 +10,8 @@ Además de eso, implementamos un sistema cliente-servidor distribuido con OpenMP
 
 
 ## Contenido
-- [Teoría](Teoria)
-- [Ambiente de desarrollo](Ambiente-de-desarrollo)
-- [Diseño del sistema](Diseno-del-sistema)
-- [Hardware utilizado](Hardware)
-- [Proceso de cifrado y descifrado](Cifrado-descifrado)
+- [Teoría](1-Teoria)
+- [Ambiente de desarrollo](2-Ambiente-de-desarrollo)
+- [Diseño del sistema](3-Diseno-del-sistema)
+- [Hardware utilizado](4-Hardware)
+- [Proceso de cifrado y descifrado](5-Cifrado-descifrado)

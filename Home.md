@@ -1,7 +1,6 @@
 # RoboticTEC - Proyecto 2
 
 ## Introducción
-## Introducción
 
 Este proyecto, llamado **RoboticTEC**, lo desarrollamos como parte del curso *Principios de Sistemas Operativos* en el Instituto Tecnológico de Costa Rica. El objetivo es aplicar varios temas vistos en clase de una forma práctica y real, como lo son el desarrollo de drivers, la interacción con hardware físico, la seguridad de la información y el procesamiento distribuido.
 

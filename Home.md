@@ -14,4 +14,3 @@ Además de eso, implementamos un sistema cliente-servidor distribuido con OpenMP
 - [Ambiente de desarrollo](2-Ambiente-de-desarrollo)
 - [Diseño del sistema](3-Diseno-del-sistema)
 - [Hardware utilizado](4-Hardware)
-- [Proceso de cifrado y descifrado](5-Cifrado-descifrado)
